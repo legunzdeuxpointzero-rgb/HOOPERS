@@ -1,0 +1,3 @@
+Mise en ligne : glisser ce dossier (décompressé) sur app.netlify.com/drop
+Numéro WhatsApp : script.js (const WA) et index.html (section contact).
+À faire : vérifier le numéro, accord écrit des 13, confidentialité, mentions légales, conditions de vente.
